@@ -1,7 +1,7 @@
 {
   "name": "repo-vet",
   "description": "Pre-use security vetting for third-party repositories — static analysis for credential theft, hidden outbound connections, install-time attacks, obfuscated payloads, and supply-chain risks.",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "author": {
     "name": "Victor",
     "url": "https://github.com/bouob"
