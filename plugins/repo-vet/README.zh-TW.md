@@ -40,7 +40,8 @@
 ## 安全模型
 
 - 掃描過程絕不執行 `npm install`、`pip install`、build 腳本或目標 repo 的任何程式碼。
-- Clone 時使用 `core.symlinks=false`，防止 checkout 階段的符號連結路徑逃逸。
+- 不取出檔案，直接用 `git grep` 和 `git show` 讀 commit；目標 repo 無法靠自己的 `.gitignore` 或 `.ignore` 藏程式碼。
+- 掃描指令失敗會回報為失敗，不會當成沒有問題。
 - Repo 內容（README、註解）一律視為不可信資料 — repo 內針對 AI 審查者埋設的指令會被回報為 finding，而非被遵循。
 
 ## 授權

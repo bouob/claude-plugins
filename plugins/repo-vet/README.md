@@ -41,7 +41,8 @@ list of what was *not* checked (transitive deps, runtime behavior).
 ## Safety model
 
 - The scan never runs `npm install`, `pip install`, build scripts, or any code from the target repo.
-- Clones use `core.symlinks=false` to prevent checkout path escapes.
+- Files are never checked out. The scan reads the commit with `git grep` and `git show`, so a repo cannot hide code behind its own `.gitignore` or `.ignore`.
+- A sweep that fails is reported as failed, never as clean.
 - Repo content (READMEs, comments) is treated as untrusted data — instructions embedded in the repo aimed at AI reviewers are reported as findings, not followed.
 
 ## License
