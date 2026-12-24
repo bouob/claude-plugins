@@ -12,7 +12,7 @@
 | [claude-statusline](https://github.com/bouob/claude-statusline) | 零相依性狀態列，內建彩虹進度條、10 種主題、rate limit 監控、自然語言設定 |
 | [coding-skills](https://github.com/bouob/coding-skills) | TypeScript、React、Python 開發方法論 — TDD、SOLID、spec-driven 設計與 code review |
 | [repo-vet](https://github.com/bouob/repo-vet) | 第三方 repo 使用前安全審查 — 靜態分析偷 key、隱藏對外連線、安裝期攻擊、混淆 payload 與供應鏈風險 |
-| [sysadmin-skills](https://github.com/bouob/sysadmin-skills) | ITIL 4 IT 維運技能 — 事件回應、變更管理與 CAB 審查、狀態溝通 |
+| [sysadmin-skills](https://github.com/bouob/sysadmin-skills) | 對齊 ITIL v5 的 IT 維運技能 — 事件回應、變更管理與 CAB 審查、狀態溝通 |
 
 ## 使用方式
 
@@ -31,8 +31,9 @@
 /plugin install repo-vet@bouob-plugins
 /plugin install sysadmin-skills@bouob-plugins
 
-# 之後更新已安裝的 plugin 到最新版
-/plugin marketplace update bouob-plugins
+# 之後更新：/plugin → Marketplaces → bouob-plugins → Update marketplace
+# 或在 shell 更新單一 plugin
+claude plugin update agent-harness@bouob-plugins
 ```
 
 ## 授權
