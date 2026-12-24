@@ -12,7 +12,7 @@ Claude Code plugin marketplace by [Victor](https://github.com/bouob).
 | [claude-statusline](https://github.com/bouob/claude-statusline) | Zero-dependency statusline with rainbow progress bar, 10 themes, rate limit monitoring, and natural language config |
 | [coding-skills](https://github.com/bouob/coding-skills) | Opinionated coding skills for TypeScript, React, and Python — TDD, SOLID, spec-driven design, and code review |
 | [repo-vet](https://github.com/bouob/repo-vet) | Pre-use security vetting for third-party repos — static analysis for credential theft, hidden outbound connections, install-time attacks, obfuscated payloads, and supply-chain risks |
-| [sysadmin-skills](https://github.com/bouob/sysadmin-skills) | ITIL 4-based IT operations skills — incident response, change management with CAB review, and status communication |
+| [sysadmin-skills](https://github.com/bouob/sysadmin-skills) | ITIL v5-aligned IT operations skills — incident response, change management with CAB review, and status communication |
 
 ## Usage
 
@@ -31,8 +31,9 @@ Claude Code plugin marketplace by [Victor](https://github.com/bouob).
 /plugin install repo-vet@bouob-plugins
 /plugin install sysadmin-skills@bouob-plugins
 
-# Update installed plugins to the latest version later
-/plugin marketplace update bouob-plugins
+# Update later: /plugin → Marketplaces → bouob-plugins → Update marketplace
+# Or update one plugin from your shell
+claude plugin update agent-harness@bouob-plugins
 ```
 
 ## License
